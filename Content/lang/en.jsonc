@@ -1,9 +1,15 @@
 {
-  "template_modid": {
-    "": "Template Mod",
+  "test_mod_awfulbananas": {
+    "": "Test Mod",
     "description": "This mod is the _Template Mod_, or someone *forgot* to exchange the description.",
     "atoms": {
       "test_atom": "Test Atom"
+    },
+    "parts": {
+      "union_bonder": {
+        "": "Union Bonder",
+        "description": "Binds two atoms together and swaps their location. If ever they are equal the union will cease to exist."
+      }
     }
   }
 }

@@ -1,10 +1,10 @@
 {
-  "mod_id": "template_modid",
+  "mod_id": "test_mod_awfulbananas",
   "version": "0.0.1",
   "mod_page_url": "",
-  "dll": "TemplateMod.dll",
+  "dll": "TestMod.dll",
   "authors": [],
-  "icon": "textures/template_modid/icon",
+  "icon": "textures/test_mod_awfulbananas/icon",
   "mappings": "",
   "dependencies": {
     "quintessential_core": "[0.7.0,)",

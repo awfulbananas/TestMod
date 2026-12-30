@@ -365,3 +365,5 @@ FodyWeavers.xsd
 
 # Runtime
 TestEnvironment/
+
+*.DS_Store
